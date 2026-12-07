@@ -255,6 +255,8 @@ github.com/traefik/traefik/v3 v3.7.19 h1:QsO+kzWt479EZ42SBZr177ONm2alX2bBaEWsp5V
 github.com/traefik/traefik/v3 v3.7.19/go.mod h1:cWOaosHycDsgqDQ3goeY6UxE47EfJ74aDFwwgsFy5wY=
 github.com/traefik/traefik/v3 v3.8.0 h1:sjLBpaUdiWopLamNPITMQEB+Zgx1+4IV6DYnjcR46Vw=
 github.com/traefik/traefik/v3 v3.8.0/go.mod h1:j6F5cyJz3YA7mFtrSiYRXGvOCbHEzHA9IeR6mq8HnOQ=
+github.com/traefik/traefik/v3 v3.8.1 h1:7xyNbbUuYi8L/P/gDdWE10fm5SmebPtRcaZLXnPp0e4=
+github.com/traefik/traefik/v3 v3.8.1/go.mod h1:Rp2wiui3SVF6tgO/m1GYdInqqna2VaLLuKitK6gqz7s=
 github.com/unrolled/render v1.0.2 h1:dGS3EmChQP3yOi1YeFNO/Dx+MbWZhdvhQJTXochM5bs=
 github.com/unrolled/render v1.0.2/go.mod h1:gN9T0NhL4Bfbwu8ann7Ry/TGHYfosul+J0obPf6NBdM=
 github.com/vulcand/predicate v1.3.0 h1:jtNe4PHbLJ649dR7Gl+MSAzUhLGtLspAkWlSjoOiXg8=
