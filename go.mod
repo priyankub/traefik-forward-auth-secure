@@ -10,7 +10,7 @@ require (
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/thomseddon/go-flags v1.4.1-0.20190507184247-a3629c504486
-	github.com/traefik/traefik/v3 v3.8.1
+	github.com/traefik/traefik/v3 v3.8.2
 	golang.org/x/oauth2 v0.38.0
 )
 
